@@ -1,0 +1,43 @@
+sort1 uses: Bubble Sort
+
+How do you know?:
+sorted10000 took 0.078s
+random10000 took 0.252s
+reversed10000 took 0.229s
+
+sorted50000 took 0.445s
+random50000 took 5.431s
+reversed50000 took 4.860s
+
+The worst scenario (big o notation) is much slower than the best scenario, omega notation.
+
+
+sort2 uses: Merge Sort
+
+How do you know?:
+sorted10000 took 0.115s
+random10000 took 0.068s
+reversed10000 took 0.070s
+
+sorted50000 took 0.500s
+random50000 took 0.456s
+reversed50000 took 0.235s
+
+The worst scenario (big o notation) and the best scenario, omega notation, take similar time.
+This sort method is faster in the worst scenario that the other two, and a bit slower in the best
+scenario compered with the bubble sort.
+
+
+sort3 uses: Selection Sort
+
+How do you know?:
+sorted10000 took 0.127s
+random10000 took 0.137s
+reversed10000 took 0.141s
+
+sorted50000 took 2.142s
+random50000 took 2.215s
+reversed50000 took 2.553s
+
+The worst scenario (big o notation) and the best scenario, omega notation, are almost identical.
+All the scenarios are much slower than previous, sort3, merge sort.
